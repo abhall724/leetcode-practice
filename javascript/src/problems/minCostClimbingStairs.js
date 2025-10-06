@@ -1,0 +1,1 @@
+// Min Cost Climbing Stairs (https://leetcode.com/problems/min-cost-climbing-stairs/)\nfunction solve(){throw new Error('Implement Min Cost Climbing Stairs');}\nmodule.exports=solve;\n

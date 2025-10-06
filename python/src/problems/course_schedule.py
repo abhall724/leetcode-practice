@@ -1,0 +1,1 @@
+"""Course Schedule (https://leetcode.com/problems/course-schedule/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Course Schedule")\n

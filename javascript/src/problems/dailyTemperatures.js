@@ -1,0 +1,1 @@
+// Daily Temperatures (https://leetcode.com/problems/daily-temperatures/)\nfunction solve(){throw new Error('Implement Daily Temperatures');}\nmodule.exports=solve;\n

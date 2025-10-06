@@ -1,0 +1,1 @@
+"""First Bad Version (https://leetcode.com/problems/first-bad-version/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement First Bad Version")\n

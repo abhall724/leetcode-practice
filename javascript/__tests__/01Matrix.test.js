@@ -1,0 +1,1 @@
+const solve=require('../src/problems/01Matrix');\ntest('placeholder',()=>{expect(typeof solve).toBe('function')});\n

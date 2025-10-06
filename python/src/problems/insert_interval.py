@@ -1,0 +1,1 @@
+"""Insert Interval (https://leetcode.com/problems/insert-interval/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Insert Interval")\n

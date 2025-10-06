@@ -1,0 +1,1 @@
+"""Linked List Cycle (https://leetcode.com/problems/linked-list-cycle/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Linked List Cycle")\n

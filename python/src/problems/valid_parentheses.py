@@ -1,0 +1,1 @@
+"""Valid Parentheses (https://leetcode.com/problems/valid-parentheses/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Valid Parentheses")\n

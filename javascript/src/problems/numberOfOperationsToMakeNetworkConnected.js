@@ -1,0 +1,1 @@
+// Number of Operations to Make Network Connected (https://leetcode.com/problems/number-of-operations-to-make-network-connected/)\nfunction solve(){throw new Error('Implement Number of Operations to Make Network Connected');}\nmodule.exports=solve;\n

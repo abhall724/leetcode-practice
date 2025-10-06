@@ -1,0 +1,1 @@
+"""Number of Provinces (https://leetcode.com/problems/number-of-provinces/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Number of Provinces")\n

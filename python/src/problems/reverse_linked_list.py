@@ -1,0 +1,1 @@
+"""Reverse Linked List (https://leetcode.com/problems/reverse-linked-list/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Reverse Linked List")\n

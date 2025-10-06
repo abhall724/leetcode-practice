@@ -1,0 +1,1 @@
+const solve=require('../src/problems/distinctSubsequences');\ntest('placeholder',()=>{expect(typeof solve).toBe('function')});\n

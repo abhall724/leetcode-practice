@@ -1,0 +1,1 @@
+"""Decode Ways (https://leetcode.com/problems/decode-ways/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Decode Ways")\n

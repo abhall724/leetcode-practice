@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.word_ladder')\n    assert hasattr(mod, 'solve')\n

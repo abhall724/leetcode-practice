@@ -1,0 +1,1 @@
+const solve=require('../src/problems/binaryTreeLevelOrderTraversal');\ntest('placeholder',()=>{expect(typeof solve).toBe('function')});\n

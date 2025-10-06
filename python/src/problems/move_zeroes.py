@@ -1,0 +1,1 @@
+"""Move Zeroes (https://leetcode.com/problems/move-zeroes/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Move Zeroes")\n

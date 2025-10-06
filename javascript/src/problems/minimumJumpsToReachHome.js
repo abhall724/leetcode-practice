@@ -1,0 +1,1 @@
+// Minimum Jumps to Reach Home (https://leetcode.com/problems/minimum-jumps-to-reach-home/)\nfunction solve(){throw new Error('Implement Minimum Jumps to Reach Home');}\nmodule.exports=solve;\n

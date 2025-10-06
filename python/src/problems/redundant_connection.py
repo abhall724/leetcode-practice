@@ -1,0 +1,1 @@
+"""Redundant Connection (https://leetcode.com/problems/redundant-connection/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Redundant Connection")\n

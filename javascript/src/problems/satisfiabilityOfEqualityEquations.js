@@ -1,0 +1,1 @@
+// Satisfiability of Equality Equations (https://leetcode.com/problems/satisfiability-of-equality-equations/)\nfunction solve(){throw new Error('Implement Satisfiability of Equality Equations');}\nmodule.exports=solve;\n

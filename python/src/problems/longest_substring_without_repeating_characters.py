@@ -1,0 +1,1 @@
+"""Longest Substring Without Repeating Characters (https://leetcode.com/problems/longest-substring-without-repeating-characters/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Longest Substring Without Repeating Characters")\n

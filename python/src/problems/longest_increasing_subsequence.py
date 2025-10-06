@@ -1,0 +1,1 @@
+"""Longest Increasing Subsequence (https://leetcode.com/problems/longest-increasing-subsequence/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Longest Increasing Subsequence")\n

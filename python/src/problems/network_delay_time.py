@@ -1,0 +1,1 @@
+"""Network Delay Time (https://leetcode.com/problems/network-delay-time/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Network Delay Time")\n

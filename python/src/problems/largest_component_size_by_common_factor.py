@@ -1,0 +1,1 @@
+"""Largest Component Size by Common Factor (https://leetcode.com/problems/largest-component-size-by-common-factor/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Largest Component Size by Common Factor")\n

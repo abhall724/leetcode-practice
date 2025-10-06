@@ -1,0 +1,1 @@
+// Max Area of Island (https://leetcode.com/problems/max-area-of-island/)\nfunction solve(){throw new Error('Implement Max Area of Island');}\nmodule.exports=solve;\n

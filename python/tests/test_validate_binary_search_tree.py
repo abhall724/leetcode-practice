@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.validate_binary_search_tree')\n    assert hasattr(mod, 'solve')\n

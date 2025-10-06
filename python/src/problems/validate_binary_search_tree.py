@@ -1,0 +1,1 @@
+"""Validate Binary Search Tree (https://leetcode.com/problems/validate-binary-search-tree/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Validate Binary Search Tree")\n

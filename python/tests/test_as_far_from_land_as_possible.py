@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.as_far_from_land_as_possible')\n    assert hasattr(mod, 'solve')\n

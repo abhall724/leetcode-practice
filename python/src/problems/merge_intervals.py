@@ -1,0 +1,1 @@
+"""Merge Intervals (https://leetcode.com/problems/merge-intervals/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Merge Intervals")\n

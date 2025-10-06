@@ -1,0 +1,1 @@
+// Minimum Genetic Mutation (https://leetcode.com/problems/minimum-genetic-mutation/)\nfunction solve(){throw new Error('Implement Minimum Genetic Mutation');}\nmodule.exports=solve;\n

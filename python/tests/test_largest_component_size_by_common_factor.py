@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.largest_component_size_by_common_factor')\n    assert hasattr(mod, 'solve')\n

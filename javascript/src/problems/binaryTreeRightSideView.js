@@ -1,0 +1,1 @@
+// Binary Tree Right Side View (https://leetcode.com/problems/binary-tree-right-side-view/)\nfunction solve(){throw new Error('Implement Binary Tree Right Side View');}\nmodule.exports=solve;\n

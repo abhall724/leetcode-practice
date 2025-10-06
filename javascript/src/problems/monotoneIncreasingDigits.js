@@ -1,0 +1,1 @@
+// Monotone Increasing Digits (https://leetcode.com/problems/monotone-increasing-digits/)\nfunction solve(){throw new Error('Implement Monotone Increasing Digits');}\nmodule.exports=solve;\n

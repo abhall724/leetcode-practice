@@ -1,0 +1,1 @@
+"""Search in Rotated Sorted Array (https://leetcode.com/problems/search-in-rotated-sorted-array/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Search in Rotated Sorted Array")\n

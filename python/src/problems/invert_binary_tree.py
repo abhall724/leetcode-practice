@@ -1,0 +1,1 @@
+"""Invert Binary Tree (https://leetcode.com/problems/invert-binary-tree/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Invert Binary Tree")\n

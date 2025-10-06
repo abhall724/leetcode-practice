@@ -1,0 +1,1 @@
+"""Maximum Depth of Binary Tree (https://leetcode.com/problems/maximum-depth-of-binary-tree/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Maximum Depth of Binary Tree")\n

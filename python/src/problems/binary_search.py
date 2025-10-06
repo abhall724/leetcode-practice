@@ -1,0 +1,1 @@
+"""Binary Search (https://leetcode.com/problems/binary-search/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Binary Search")\n

@@ -1,0 +1,1 @@
+// Kth Smallest Element in a BST (https://leetcode.com/problems/kth-smallest-element-in-a-bst/)\nfunction solve(){throw new Error('Implement Kth Smallest Element in a BST');}\nmodule.exports=solve;\n

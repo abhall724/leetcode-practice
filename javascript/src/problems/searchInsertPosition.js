@@ -1,0 +1,1 @@
+// Search Insert Position (https://leetcode.com/problems/search-insert-position/)\nfunction solve(){throw new Error('Implement Search Insert Position');}\nmodule.exports=solve;\n

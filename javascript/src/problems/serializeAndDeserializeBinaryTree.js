@@ -1,0 +1,1 @@
+// Serialize and Deserialize Binary Tree (https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)\nfunction solve(){throw new Error('Implement Serialize and Deserialize Binary Tree');}\nmodule.exports=solve;\n

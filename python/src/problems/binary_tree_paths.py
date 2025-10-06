@@ -1,0 +1,1 @@
+"""Binary Tree Paths (https://leetcode.com/problems/binary-tree-paths/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Binary Tree Paths")\n

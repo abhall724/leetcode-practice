@@ -1,0 +1,1 @@
+"""Minimum Height Trees (https://leetcode.com/problems/minimum-height-trees/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Minimum Height Trees")\n

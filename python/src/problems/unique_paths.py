@@ -1,0 +1,1 @@
+"""Unique Paths (https://leetcode.com/problems/unique-paths/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Unique Paths")\n

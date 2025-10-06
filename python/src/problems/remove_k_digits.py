@@ -1,0 +1,1 @@
+"""Remove K Digits (https://leetcode.com/problems/remove-k-digits/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Remove K Digits")\n

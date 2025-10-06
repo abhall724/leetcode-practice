@@ -1,0 +1,1 @@
+// Guess Number Higher or Lower (https://leetcode.com/problems/guess-number-higher-or-lower/)\nfunction solve(){throw new Error('Implement Guess Number Higher or Lower');}\nmodule.exports=solve;\n

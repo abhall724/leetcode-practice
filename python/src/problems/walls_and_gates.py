@@ -1,0 +1,1 @@
+"""Walls and Gates (https://leetcode.com/problems/walls-and-gates/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Walls and Gates")\n

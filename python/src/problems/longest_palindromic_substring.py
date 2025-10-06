@@ -1,0 +1,1 @@
+"""Longest Palindromic Substring (https://leetcode.com/problems/longest-palindromic-substring/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Longest Palindromic Substring")\n

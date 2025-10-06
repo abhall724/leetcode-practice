@@ -1,0 +1,1 @@
+// Boundary of Binary Tree (https://leetcode.com/problems/boundary-of-a-binary-tree/)\nfunction solve(){throw new Error('Implement Boundary of Binary Tree');}\nmodule.exports=solve;\n

@@ -1,0 +1,1 @@
+"""Task Scheduler (https://leetcode.com/problems/task-scheduler/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Task Scheduler")\n

@@ -1,0 +1,1 @@
+"""House Robber (https://leetcode.com/problems/house-robber/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement House Robber")\n

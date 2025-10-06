@@ -1,0 +1,1 @@
+// Contains Duplicate (https://leetcode.com/problems/contains-duplicate/)\nfunction solve(){throw new Error('Implement Contains Duplicate');}\nmodule.exports=solve;\n

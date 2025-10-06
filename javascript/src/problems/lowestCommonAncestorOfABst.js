@@ -1,0 +1,1 @@
+// Lowest Common Ancestor of a BST (https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)\nfunction solve(){throw new Error('Implement Lowest Common Ancestor of a BST');}\nmodule.exports=solve;\n

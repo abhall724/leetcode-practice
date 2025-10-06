@@ -1,0 +1,1 @@
+// Open the Lock (https://leetcode.com/problems/open-the-lock/)\nfunction solve(){throw new Error('Implement Open the Lock');}\nmodule.exports=solve;\n

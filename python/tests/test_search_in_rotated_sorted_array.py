@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.search_in_rotated_sorted_array')\n    assert hasattr(mod, 'solve')\n

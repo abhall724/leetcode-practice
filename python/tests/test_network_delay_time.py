@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.network_delay_time')\n    assert hasattr(mod, 'solve')\n

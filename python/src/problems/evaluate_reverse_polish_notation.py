@@ -1,0 +1,1 @@
+"""Evaluate Reverse Polish Notation (https://leetcode.com/problems/evaluate-reverse-polish-notation/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Evaluate Reverse Polish Notation")\n

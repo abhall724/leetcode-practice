@@ -1,0 +1,1 @@
+"""Word Break (https://leetcode.com/problems/word-break/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Word Break")\n

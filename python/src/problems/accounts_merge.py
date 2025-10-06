@@ -1,0 +1,1 @@
+"""Accounts Merge (https://leetcode.com/problems/accounts-merge/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Accounts Merge")\n

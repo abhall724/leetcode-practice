@@ -1,0 +1,1 @@
+"""Number of Islands (https://leetcode.com/problems/number-of-islands/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Number of Islands")\n

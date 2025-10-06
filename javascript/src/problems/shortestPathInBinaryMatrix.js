@@ -1,0 +1,1 @@
+// Shortest Path in Binary Matrix (https://leetcode.com/problems/shortest-path-in-binary-matrix/)\nfunction solve(){throw new Error('Implement Shortest Path in Binary Matrix');}\nmodule.exports=solve;\n

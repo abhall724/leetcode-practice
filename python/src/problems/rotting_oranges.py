@@ -1,0 +1,1 @@
+"""Rotting Oranges (https://leetcode.com/problems/rotting-oranges/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Rotting Oranges")\n

@@ -1,0 +1,1 @@
+// Path With Maximum Probability (https://leetcode.com/problems/path-with-maximum-probability/)\nfunction solve(){throw new Error('Implement Path With Maximum Probability');}\nmodule.exports=solve;\n

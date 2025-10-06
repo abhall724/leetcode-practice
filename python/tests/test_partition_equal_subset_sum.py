@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.partition_equal_subset_sum')\n    assert hasattr(mod, 'solve')\n

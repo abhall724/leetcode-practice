@@ -1,0 +1,1 @@
+// Permutations (https://leetcode.com/problems/permutations/)\nfunction solve(){throw new Error('Implement Permutations');}\nmodule.exports=solve;\n

@@ -1,0 +1,1 @@
+const solve=require('../src/problems/monotoneIncreasingDigits');\ntest('placeholder',()=>{expect(typeof solve).toBe('function')});\n

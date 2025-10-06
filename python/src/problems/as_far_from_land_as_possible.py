@@ -1,0 +1,1 @@
+"""As Far from Land as Possible (https://leetcode.com/problems/as-far-from-land-as-possible/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement As Far from Land as Possible")\n

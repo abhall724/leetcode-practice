@@ -1,0 +1,1 @@
+// Longest Common Prefix (https://leetcode.com/problems/longest-common-prefix/)\nfunction solve(){throw new Error('Implement Longest Common Prefix');}\nmodule.exports=solve;\n

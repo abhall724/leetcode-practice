@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.evaluate_reverse_polish_notation')\n    assert hasattr(mod, 'solve')\n

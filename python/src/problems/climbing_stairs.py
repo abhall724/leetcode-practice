@@ -1,0 +1,1 @@
+"""Climbing Stairs (https://leetcode.com/problems/climbing-stairs/)\nAuto-generated stub.\n"""\n\ndef solve(*args, **kwargs):\n    raise NotImplementedError("Implement Climbing Stairs")\n

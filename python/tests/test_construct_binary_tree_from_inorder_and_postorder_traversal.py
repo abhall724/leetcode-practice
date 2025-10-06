@@ -1,0 +1,1 @@
+import importlib\n\ndef test_placeholder():\n    mod = importlib.import_module('problems.construct_binary_tree_from_inorder_and_postorder_traversal')\n    assert hasattr(mod, 'solve')\n
